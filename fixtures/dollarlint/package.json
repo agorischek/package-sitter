@@ -4,5 +4,5 @@
   "type": "module",
   "scripts": { "test": "node ../../scripts/smoke.mjs dollarlint" },
   "dependencies": { "dollarlint": "0.1.29" },
-  "overrides": { "tar": "8.0.2" }
+  "overrides": { "tar": "8.2.3" }
 }
